@@ -1,11 +1,12 @@
 
 // 1. Senarai menu: setiap item ada nama dan harga
 const menu = [
-    { nama: 'Nasi Ayam', harga: 5.00 },
+    { nama: 'Nasi Ayam', harga: 6.00 },
     { nama: 'Mi Goreng', harga: 4.00 },
     { nama: 'Nasi Goreng Kampung', harga: 4.50 },
-    { nama: 'Teh Ais', harga: 2.00 },
-    { nama: 'Milo Ais', harga: 2.50 },
+    { nama: 'Teh Ais', harga: 3.00 },
+    { nama: 'Milo Ais', harga: 3.00 },
+    { nama: 'Sirap Ais', harga: 1.50 },
 ];
 
 // 2. Papar tarikh hari ini dalam Bahasa Melayu
